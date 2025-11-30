@@ -1,0 +1,2 @@
+# AI Reading Companion Backend
+
